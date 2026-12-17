@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Demand Intelligence",
+  "description": "Academic machine learning analytics platform for hotel booking behavior, cancellation prediction, demand forecasting, customer segmentation, anomaly detection, and algorithm benchmarking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
